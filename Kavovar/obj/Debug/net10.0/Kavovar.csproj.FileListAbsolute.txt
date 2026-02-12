@@ -1,0 +1,14 @@
+C:\Users\jirik\Source\Repos\2025-p4a-prg-dp-11-rakucak_belohlav\Kavovar\bin\Debug\net10.0\Kavovar.exe
+C:\Users\jirik\Source\Repos\2025-p4a-prg-dp-11-rakucak_belohlav\Kavovar\bin\Debug\net10.0\Kavovar.deps.json
+C:\Users\jirik\Source\Repos\2025-p4a-prg-dp-11-rakucak_belohlav\Kavovar\bin\Debug\net10.0\Kavovar.runtimeconfig.json
+C:\Users\jirik\Source\Repos\2025-p4a-prg-dp-11-rakucak_belohlav\Kavovar\bin\Debug\net10.0\Kavovar.dll
+C:\Users\jirik\Source\Repos\2025-p4a-prg-dp-11-rakucak_belohlav\Kavovar\bin\Debug\net10.0\Kavovar.pdb
+C:\Users\jirik\Source\Repos\2025-p4a-prg-dp-11-rakucak_belohlav\Kavovar\obj\Debug\net10.0\Kavovar.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\jirik\Source\Repos\2025-p4a-prg-dp-11-rakucak_belohlav\Kavovar\obj\Debug\net10.0\Kavovar.AssemblyInfoInputs.cache
+C:\Users\jirik\Source\Repos\2025-p4a-prg-dp-11-rakucak_belohlav\Kavovar\obj\Debug\net10.0\Kavovar.AssemblyInfo.cs
+C:\Users\jirik\Source\Repos\2025-p4a-prg-dp-11-rakucak_belohlav\Kavovar\obj\Debug\net10.0\Kavovar.csproj.CoreCompileInputs.cache
+C:\Users\jirik\Source\Repos\2025-p4a-prg-dp-11-rakucak_belohlav\Kavovar\obj\Debug\net10.0\Kavovar.dll
+C:\Users\jirik\Source\Repos\2025-p4a-prg-dp-11-rakucak_belohlav\Kavovar\obj\Debug\net10.0\refint\Kavovar.dll
+C:\Users\jirik\Source\Repos\2025-p4a-prg-dp-11-rakucak_belohlav\Kavovar\obj\Debug\net10.0\Kavovar.pdb
+C:\Users\jirik\Source\Repos\2025-p4a-prg-dp-11-rakucak_belohlav\Kavovar\obj\Debug\net10.0\Kavovar.genruntimeconfig.cache
+C:\Users\jirik\Source\Repos\2025-p4a-prg-dp-11-rakucak_belohlav\Kavovar\obj\Debug\net10.0\ref\Kavovar.dll
